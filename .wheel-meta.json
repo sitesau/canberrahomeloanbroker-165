@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1057,
+  "structure": "wheel",
+  "slug": "canberrahomeloanbroker-165",
+  "project": "mortgage-broker-canberra-beginner-guide-6e7cf6d305e8184e1159e38",
+  "parent_t1_ref": "canberrahomeloanbroker-016",
+  "node_role": "buffer",
+  "money_target": "canberrahomeloanbroker.com.au",
+  "primary_kw": "mortgage broker canberra beginner guide",
+  "intended_url": "https://sites-e470-2.web.app/mortgage-broker-canberra-beginner-guide-6e7cf6d305e8184e1159e38/",
+  "tier": "T2",
+  "writeback_nonce": "b9849aaa67c5fd34",
+  "links": [
+    {
+      "target_url": "https://s3.ap-southeast-2.amazonaws.com/canberrahomeloanbroker-016/mortgage-broker-canberra.html",
+      "anchor": "https://s3.ap-southeast-2.amazonaws.com/canberrahomeloanbroker-016/mortgage-broker-canberra.html",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "url"
+    }
+  ]
+}
